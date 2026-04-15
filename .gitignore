@@ -1,0 +1,46 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# Android
+android/.gradle/
+android/local.properties
+android/captures/
+android/key.properties
+android/.idea/
+*.apk
+*.aab
+
+# iOS
+ios/.symlinks/
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.dart_tool/
+*.ipa
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+
+# VSCode
+.vscode/launch.json
+
+# macOS
+.DS_Store
+
+# Environment files (never commit secrets)
+.env
+*.env
+
+# Coverage
+coverage/
+
+# Generated files
+*.g.dart
+*.freezed.dart
